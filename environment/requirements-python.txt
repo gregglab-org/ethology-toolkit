@@ -1,0 +1,21 @@
+# Core
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+seaborn
+# Keypoint configuration (config.yaml; 00-vision, 01-tracenet, 03-micro_motifs)
+pyyaml
+# Deep learning (vision, TRACE-net, SegmentTransformer); CUDA build recommended
+torch>=2.0
+# Video / images (00-vision)
+opencv-python
+# Graphs (09-transformer/code/10_plot_grammar_and_roles.py)
+networkx
+# Speed-up for permutation tests (08-transition_analysis)
+numba
+# Optional: embedding plots in 09-transformer (falls back to t-SNE if missing)
+umap-learn
+tqdm
+pyarrow

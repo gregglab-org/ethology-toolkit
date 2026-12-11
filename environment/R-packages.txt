@@ -1,0 +1,68 @@
+# Modelling and statistics
+glmmTMB
+MASS
+emmeans
+lme4
+car
+performance
+broom
+broom.mixed
+glmnet
+nnet
+vegan
+AER
+psych
+DescTools
+caret
+e1071
+qvalue          # Bioconductor
+
+# Clustering (DeepFeats)
+dynamicTreeCut
+clusterRepro
+dendextend
+
+# Data handling
+dplyr
+tidyr
+tibble
+purrr
+forcats
+stringr
+readr
+readxl
+tidyverse
+conflicted
+Rmisc
+
+# Plotting
+ggplot2
+ggpubr
+ggrepel
+ggridges
+ggVennDiagram
+patchwork
+gridExtra
+pheatmap
+gplots
+corrplot
+UpSetR
+RColorBrewer
+viridis
+viridisLite
+colorspace
+scales
+plot3D
+Rtsne
+magick
+
+# DeepFeats Shiny app
+shiny
+shinyjs
+shinycssloaders
+colourpicker
+DT
+ipc
+future
+Rcpp
+V8

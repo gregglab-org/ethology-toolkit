@@ -1,0 +1,20 @@
+# conda environment used to produce the results in this package.
+#   conda env create -f environment.yml && conda activate ffr-pseudotime
+name: ffr-pseudotime
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11.16
+  - numpy=2.4.6
+  - pandas=2.3.3
+  - scipy=1.17.1
+  - scikit-learn=1.9.0
+  - scanpy=1.11.5
+  - anndata=0.12.19
+  - numba=0.67.0
+  - matplotlib=3.11.1
+  - pip
+  - pip:
+      - fpdf2==2.9.0
+      - pypdfium2==5.14.0
+      - python-docx==1.2.0

@@ -1,0 +1,52 @@
+keypoints:
+- nose
+- head_center
+- ear_left
+- ear_right
+- neck
+- body_left
+- body_middle
+- body_right
+- hip_left
+- hip_middle
+- hip_right
+- tail_base
+- tail_center
+- tail_tip
+
+skeleton:
+  spine:
+    - nose
+    - head_center
+    - neck
+    - body_middle
+    - hip_middle
+    - tail_base
+    - tail_center
+    - tail_tip
+  left:
+    - nose
+    - ear_left
+    - body_left
+    - hip_left
+    - tail_base
+  right:
+    - nose
+    - ear_right
+    - body_right
+    - hip_right
+    - tail_base
+  diamond:
+    - head_center
+    - ear_left
+    - neck
+    - ear_right
+    - head_center
+  body_mid:
+    - body_left
+    - body_middle
+    - body_right
+  hip_mid:
+    - hip_left
+    - hip_middle
+    - hip_right
