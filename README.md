@@ -1,4 +1,4 @@
-# Foraging behavior toolkit — code for "An ethology toolkit reveals fasting and recovery reorganize behavioral units of naturalistic foraging across timescales in mice"
+# EthoTools — code for "An ethology toolkit reveals fasting and recovery reorganize behavioral units of naturalistic foraging across timescales in mice"
 
 Gregg Lab, University of Utah. *(Authors, citation and license to be added.)*
 
