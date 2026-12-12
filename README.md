@@ -1,6 +1,6 @@
 # EthoTools — code for "An ethology toolkit reveals fasting and recovery reorganize behavioral units of naturalistic foraging across timescales in mice"
 
-Gregg Lab, University of Utah. *(Authors, citation and license to be added.)*
+Gregg Lab, University of Utah. *(Authors and citation to be added.)*
 
 The analysis code behind the paper, from video to statistics. The folders are of two kinds:
 
@@ -8,6 +8,10 @@ The analysis code behind the paper, from video to statistics. The folders are of
 - **Analysis stages** (`02`, `04`–`12`): the code exactly as run for the paper. They are a record of how each result was made, not a package: many scripts have hard-coded paths from the lab's machines and settings edited by hand between runs. Each README gives the order to run, the data formats, and what to edit.
 
 Data and model weights are not in the repository.
+
+## License
+
+This repository is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE). It permits academic, nonprofit, and personal research use. Commercial use requires a separate commercial license from the repository owner.
 
 ## The pipeline
 
